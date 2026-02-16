@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+nltk
+sentence-transformers
+scikit-learn
+xgboost
+torch
+joblib
+pandas
+numpy
+sse-starlette
